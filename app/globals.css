@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 20 14% 4%;
+  --fg: 210 40% 98%;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-neutral-950 text-neutral-100 antialiased;
+}
+
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-2xl px-4 py-2 border border-neutral-800 hover:border-neutral-700 transition;
+}
+
+.card {
+  @apply rounded-2xl border border-neutral-800 p-5 hover:border-neutral-700 transition shadow-sm;
+}
